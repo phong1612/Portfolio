@@ -19,7 +19,7 @@ export default function AboutMe() {
                                 <img src={logo} alt="LinkedIn Avatar" />
                             </div>
                         </a>
-                        <a href="https://www.instagram.com/ph.dinh_/" target='_blank'>
+                        <a href="https://www.instagram.com/_jason_.jpeg/" target='_blank'>
                             <div className={styles['socialItems']}>
                                 <img src={instagram} alt="Instagram Avatar" />
                             </div>

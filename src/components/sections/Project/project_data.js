@@ -1,7 +1,7 @@
 export default [
     {
         id: 1,
-        url: "https://phong-dinh-portfolio.vercel.app/",
+        url: "https://phong-dinh.site/",
         name:"Portfolio",
         Description: "My personal portfolio website showcasing my experience, skills, and resume",
         on: false
@@ -22,7 +22,7 @@ export default [
     },
     {
         id: 4,
-        url: "https://greenchanger.me/",
+        url: "https://eportfolio.monash.edu/view/view.php?t=1b5079b0ab9eec9582bc",
         name: "GreenChanger",
         Description: "A website that allow users to simulate planting trees of different species and size as well as look at council canopy map.",
         on: false
