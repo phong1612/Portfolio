@@ -12,7 +12,9 @@ export default function MainContent(props) {
     return (
         <main className={styles[props.lightMode ? "light" : "dark"]}>
         
-            <section ref={props.aboutRef}><AboutMe /></section>
+            <section ref={props.aboutRef}>
+                <AboutMe onProjects={props.onProj} />
+            </section>
 
             <section ref={props.skillRef}><Skill /></section>
                 

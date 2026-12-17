@@ -35,6 +35,7 @@ export default function App() {
       skillRef={skillRef}
       expRef={expRef}
       projRef={projRef}
+      onProj={() => scrollTo(projRef)}
       resumeRef={resumeRef}
       buttonContent={buttonContent} 
       setButton={setButton} 

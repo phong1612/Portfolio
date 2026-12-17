@@ -1,7 +1,7 @@
 export default [
     {
         id: 1,
-        url: "https://phong-dinh.site/",
+        url: "https://github.com/phong1612/Portfolio",
         name:"Portfolio",
         Description: "My personal portfolio website showcasing my experience, skills, and resume",
         on: false
